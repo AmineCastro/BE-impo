@@ -1,0 +1,64 @@
+
+import { AllocationRecord } from './types';
+
+export const MOCK_DATA: AllocationRecord[] = [];
+
+export const DRAENF_LIST = [
+  'BÉNI MELLAL-KHÉNIFRA',
+  'DRÂA-TAFILALET',
+  'EDDAKHLA OUED EDDAHAB',
+  'FÈS-MEKNÈS',
+  'GRAND CASABLANCA-SETTAT',
+  'GUELMIM-OUED NOUN',
+  'LAAYOUNE-SAKIA EL HAMRA',
+  'MARRAKECH-SAFI',
+  'ORIENTAL',
+  'RABAT-SALÉ-KÉNITRA',
+  'SOUSS-MASSA',
+  'TANGER-TETOUAN-AL HOCEIMA'
+];
+
+export const REGIONS_ADMIN_LIST = [...DRAENF_LIST];
+
+/**
+ * Mapping des pépinières par DRANEF pour la validation inter-régionale.
+ * IMPORTANT : Les noms doivent correspondre EXACTEMENT à ceux de votre base de données.
+ */
+export const NURSERY_OWNERS: Record<string, string> = {
+  // SOUSS-MASSA
+  'AIT HAMMADI': 'SOUSS-MASSA',
+  'TAROUDANT': 'SOUSS-MASSA',
+  'PEPINIERE AIT HAMMADI': 'SOUSS-MASSA',
+  
+  // MARRAKECH-SAFI
+  'SIDI CHIKER': 'MARRAKECH-SAFI',
+  'ABDA': 'MARRAKECH-SAFI',
+  
+  // BÉNI MELLAL-KHÉNIFRA
+  'AZILAL': 'BÉNI MELLAL-KHÉNIFRA',
+  'KASBA TADLA': 'BÉNI MELLAL-KHÉNIFRA',
+  
+  // RABAT-SALÉ-KÉNITRA
+  'CHETBA': 'RABAT-SALÉ-KÉNITRA',
+  'DAR SALEM': 'RABAT-SALÉ-KÉNITRA',
+  'SIDI AMIRA': 'RABAT-SALÉ-KÉNITRA',
+  'FOUARATE': 'RABAT-SALÉ-KÉNITRA',
+  
+  // FÈS-MEKNÈS
+  'AZROU': 'FÈS-MEKNÈS',
+  'BAB AZHAR': 'FÈS-MEKNÈS',
+  'BOUHLOU': 'FÈS-MEKNÈS',
+  'SAHEL BOUTAHER': 'FÈS-MEKNÈS',
+  
+  // GRAND CASABLANCA-SETTAT
+  'MACHRAA BEN ABOU': 'GRAND CASABLANCA-SETTAT',
+  
+  // GUELMIM-OUED NOUN
+  'GUELMIM': 'GUELMIM-OUED NOUN',
+  
+  // LAAYOUNE-SAKIA EL HAMRA
+  'FOUM EL OUED': 'LAAYOUNE-SAKIA EL HAMRA',
+  
+  // ORIENTAL
+  'EL HAMRI': 'ORIENTAL'
+};
